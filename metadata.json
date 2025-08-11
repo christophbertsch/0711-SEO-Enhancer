@@ -1,0 +1,6 @@
+{
+  "name": "Product SEO Enricher",
+  "description": "An application to search for products and use AI to enrich product information for SEO.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
